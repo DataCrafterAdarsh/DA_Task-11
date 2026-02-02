@@ -1,0 +1,3 @@
+group,total_users,conversions,conversion_rate,p_value,decision
+Control (No Email),2442,13,0.005323505323505323,4.602536072899462e-28,Reject H0
+Test (Email Sent),2415,15,0.006211180124223602,4.602536072899462e-28,Reject H0

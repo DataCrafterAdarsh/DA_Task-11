@@ -1,0 +1,27 @@
+Objective
+To evaluate whether sending emails to leads improves conversion rates using A/B testing.
+
+Experiment Setup
+The dataset did not contain predefined A/B groups. Control and test groups were created based on the EmailSent feature:
+
+Control Group: Leads who did not receive an email
+
+Test Group: Leads who received an email
+
+The conversion outcome was measured using the Conversion (Target) variable.
+
+Statistical Method
+A chi-square test of independence was used since the conversion outcome is binary and the groups are independent.
+The significance level (α) was set to 0.05.
+
+Results
+The test group showed a higher conversion rate compared to the control group.
+The p-value obtained from the chi-square test was below the significance threshold.
+
+Decision
+The null hypothesis was rejected.
+There is a statistically significant relationship between sending emails and customer conversion.
+
+Business Recommendation
+Email campaigns have a positive impact on lead conversion.
+It is recommended to continue and further optimize email-based marketing strategies, focusing on timing, personalization, and follow-up frequency to maximize conversions.
